@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luiz Augusto Lopes — Desenvolvedor Full-Stack &amp; Automação</title>
+  <meta
+    name="description"
+    content="Portfólio pessoal de Luiz Augusto Lopes de Melo Junior — Desenvolvedor Full-Stack, Automação de Processos em Python, Arquitetura Web e Sistemas Institucionais (CIBIPE, CAIS/OJC, FAS, Mala e Conta)."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo</a>
+
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand" href="#topo" aria-label="Início — Luiz Augusto Lopes">
+        <span class="brand-badge" aria-hidden="true">LA</span>
+        <span class="brand-text">
+          <strong>Luiz Augusto</strong>
+          <small>Dev Full-Stack</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#competencias">Competências</a>
+        <a href="#formacao">Formação</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Alternar tema claro e escuro"
+          title="Alternar tema"
+        >
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">🌙</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="Abrir menu"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Recife, PE · Disponível para projetos e teletrabalho
+          </div>
+
+          <h1>
+            Transformando regras complexas em
+            <span class="text-gradient">software seguro, claro e confiável.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Olá, sou <strong>Luiz Augusto Lopes de Melo Junior</strong> — desenvolvedor de software,
+            analista de sistemas e especialista em automação de processos com Python, FastAPI, React,
+            TypeScript e engenharia assistida por IA.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projetos">Ver projetos desenvolvidos</a>
+            <a class="btn btn-secondary" href="#contato">Entrar em contato</a>
+          </div>
+
+          <dl class="hero-metrics" aria-label="Destaques profissionais">
+            <div>
+              <dt>Projetos em destaque</dt>
+              <dd>5+ sistemas</dd>
+            </div>
+            <div>
+              <dt>Foco principal</dt>
+              <dd>Full-Stack &amp; Automação</dd>
+            </div>
+            <div>
+              <dt>Base acadêmica</dt>
+              <dd>TI + Eng. de Sistemas + Direito</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumo técnico do perfil">
+          <div class="terminal-bar" aria-hidden="true">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-amber"></span>
+            <span class="dot dot-green"></span>
+            <span class="terminal-title">perfil-dev.json</span>
+          </div>
+          <pre class="code-preview"><code>{
+  <span class="tok-key">"nome"</span>: <span class="tok-str">"Luiz Augusto Lopes"</span>,
+  <span class="tok-key">"atuacao"</span>: [
+    <span class="tok-str">"Desenvolvimento Full-Stack"</span>,
+    <span class="tok-str">"Automação de Processos (Python)"</span>,
+    <span class="tok-str">"Arquitetura &amp; Segurança Multi-Tenant"</span>
+  ],
+  <span class="tok-key">"stack_core"</span>: [
+    <span class="tok-str">"Python / FastAPI"</span>,
+    <span class="tok-str">"React / Vite / Next.js"</span>,
+    <span class="tok-str">"SQLite / PostgreSQL"</span>,
+    <span class="tok-str">"Docker / Caddy / Nginx"</span>
+  ],
+  <span class="tok-key">"projetos"</span>: [
+    <span class="tok-str">"CIBIPE"</span>, <span class="tok-str">"CAIS (OJC TRF5)"</span>,
+    <span class="tok-str">"FAS"</span>, <span class="tok-str">"Mala e Conta"</span>
+  ],
+  <span class="tok-key">"disciplina"</span>: <span class="tok-str">"TDD + Code Review + LGPD"</span>
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section section-alt" id="sobre">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Perfil Profissional</span>
+          <h2>Ponte entre regras de negócio rigorosas e engenharia moderna</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Combino formação técnica em <strong>Web Design e Programação</strong> e
+              <strong>Especialização em Engenharia de Sistemas</strong> com a visão analítica e normativa
+              do <strong>Bacharelado em Direito</strong> e da atuação prática no serviço público federal
+              (TRF5).
+            </p>
+            <p>
+              Essa interseção permite traduzir estatutos, normas regimentais, fluxos judiciais e rotinas
+              administrativas complexas em aplicações web modernas — com atenção obsessiva à
+              <strong>segurança de dados (LGPD e sigilo)</strong>, <strong>precisão financeira</strong>,
+              <strong>testes automatizados</strong> e <strong>experiência limpa para o usuário final</strong>.
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <h3>Segurança &amp; Privacidade</h3>
+              <p>
+                Autorização validada no servidor, isolamento multi-tenant, 2FA TOTP, proteção contra
+                IDOR/CSRF e conformidade com LGPD e sigilo judicial.
+              </p>
+            </article>
+            <article class="pillar-card">
+              <h3>Qualidade Verificável</h3>
+              <p>
+                Desenvolvimento orientado a testes (TDD), suítes isoladas de regressão e revisão
+                estruturada focada em integridade de dados e bordas críticas.
+              </p>
+            </article>
+            <article class="pillar-card">
+              <h3>Domínio &amp; Clareza</h3>
+              <p>
+                Modelagem fiel de regras institucionais (cálculos progressivos, quórum, reservas sem
+                conflito, prestação de contas) em interfaces intuitivas.
+              </p>
+            </article>
+            <article class="pillar-card">
+              <h3>Engenharia com IA</h3>
+              <p>
+                Uso disciplinado de agentes e <em>skills</em> especializados para acelerar entregas com
+                arquitetura consistente e validação técnica rigorosa.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-header projects-head">
+          <div>
+            <span class="eyebrow">Portfólio</span>
+            <h2>Projetos Desenvolvidos</h2>
+            <p class="section-subtitle">
+              Sistemas construídos para resolver dores reais de gestão institucional, sessões
+              colegiadas, benefícios assistenciais, finanças em grupo e automação judicial.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filtrar projetos por categoria">
+            <button type="button" class="filter-btn active" data-filter="todos" role="tab" aria-selected="true">
+              Todos
+            </button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">
+              Sistemas Web
+            </button>
+            <button type="button" class="filter-btn" data-filter="judiciario" role="tab" aria-selected="false">
+              Judiciário &amp; Automação
+            </button>
+            <button type="button" class="filter-btn" data-filter="mobile" role="tab" aria-selected="false">
+              Mobile / PWA
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid" aria-live="polite">
+          <!-- Renderizado dinamicamente por app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPETÊNCIAS -->
+    <section class="section section-alt" id="competencias">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Stack &amp; Especialidades</span>
+          <h2>Tecnologias e Práticas Utilizadas</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group">
+            <h3>Back-end &amp; APIs</h3>
+            <ul class="tag-list">
+              <li>Python 3.12+</li>
+              <li>FastAPI</li>
+              <li>SQLAlchemy</li>
+              <li>Pydantic</li>
+              <li>Node.js / Next.js</li>
+              <li>Prisma ORM</li>
+              <li>SSE (Tempo Real)</li>
+              <li>ReportLab (PDF)</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Front-end &amp; Mobile</h3>
+            <ul class="tag-list">
+              <li>React</li>
+              <li>Vite</li>
+              <li>TypeScript / JS</li>
+              <li>HTML5 &amp; CSS3</li>
+              <li>PWA Offline-First</li>
+              <li>IndexedDB</li>
+              <li>Empacotamento Android APK</li>
+              <li>Múltiplos Temas / UX</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Dados, Segurança &amp; DevOps</h3>
+            <ul class="tag-list">
+              <li>PostgreSQL</li>
+              <li>SQLite + Gatilhos SQL</li>
+              <li>Multi-Tenant &amp; RBAC</li>
+              <li>OAuth 2.0 / PKCE / 2FA TOTP</li>
+              <li>LGPD &amp; Sigilo no Servidor</li>
+              <li>Docker / Compose</li>
+              <li>Caddy / Nginx / VPS Linux</li>
+              <li>Backups Cifrados (Restic)</li>
+            </ul>
+          </article>
+
+          <article class="skill-group">
+            <h3>Automação &amp; Qualidade</h3>
+            <ul class="tag-list">
+              <li>Automação Python / Excel</li>
+              <li>Fluxos PJe (jBPM / EL)</li>
+              <li>Dashboards OpenXML / BI</li>
+              <li>TDD (unittest / Vitest)</li>
+              <li>Testes E2E (Playwright)</li>
+              <li>Code Review Estruturado</li>
+              <li>Workflows Multi-IA</li>
+              <li>OBS Studio / Transmissão</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section class="section" id="formacao">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Trajetória &amp; Base Acadêmica</span>
+          <h2>Formação e Aperfeiçoamento</h2>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="timeline-col">
+            <h3 class="col-title">Formação Acadêmica</h3>
+            <ol class="timeline">
+              <li>
+                <span class="timeline-year">2023 – 2024</span>
+                <h4>Bacharelado em Direito</h4>
+                <p>Centro Universitário Maurício de Nassau (Uninassau)</p>
+              </li>
+              <li>
+                <span class="timeline-year">2011</span>
+                <h4>Especialização em Engenharia de Sistemas</h4>
+                <p>Escola Superior Aberta do Brasil (ESAB)</p>
+              </li>
+              <li>
+                <span class="timeline-year">2009</span>
+                <h4>Tecnologia em Web Design e Programação</h4>
+                <p>Universidade do Sul de Santa Catarina (Unisul)</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="timeline-col">
+            <h3 class="col-title">Cursos &amp; Experiência Aplicada</h3>
+            <ol class="timeline">
+              <li>
+                <span class="timeline-year">2021 – atual</span>
+                <h4>Tribunal Regional Federal da 5ª Região (TRF5)</h4>
+                <p>
+                  Automação de rotinas judiciais e administrativas em Python, testes funcionais do
+                  módulo de Sessão de Julgamento do PJe e idealização do sistema CAIS.
+                </p>
+              </li>
+              <li>
+                <span class="timeline-year">2025</span>
+                <h4>Python Avançado para Ciência de Dados · 40h</h4>
+                <p>Conselho Nacional de Justiça (CNJ)</p>
+              </li>
+              <li>
+                <span class="timeline-year">2023 &amp; 2025</span>
+                <h4>Configuração e Engenharia de Fluxos no PJe · 100h</h4>
+                <p>ENAP (60h) e TRF5 (40h)</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section section-alt" id="contato">
+      <div class="container">
+        <div class="contact-card">
+          <div>
+            <span class="eyebrow">Contato</span>
+            <h2>Vamos conversar sobre um projeto ou desafio técnico?</h2>
+            <p class="contact-text">
+              Aberto a troca de ideias, projetos de sistemas web sob medida, automação de processos
+              e colaboração técnica em regime remoto.
+            </p>
+          </div>
+
+          <div class="contact-actions" id="contact-actions">
+            <!-- Links configuráveis em app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Luiz Augusto Lopes de Melo Junior. Desenvolvido em HTML, CSS e JavaScript puros.</p>
+      <a href="#topo" class="back-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DETALHES DO PROJETO -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-header">
+        <div>
+          <span class="modal-badge" id="modal-badge"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Fechar detalhes">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
